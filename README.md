@@ -2,20 +2,95 @@
 
 Live portfolio: **https://mohinsem.github.io**
 
-Performance Marketing Leader across Google, Microsoft, Meta & TikTok Ads.
+**Performance Marketing Leader · Google, Microsoft, Meta & TikTok Ads**
 
-> I check the tracking, find the waste, then put budget behind what sells.
+I check the tracking, find the waste, then put budget behind what sells.
 
-## Headline results (projects shown)
+🌐 **Full portfolio (all 28 pages):** https://mohinsem.github.io
+💼 **LinkedIn:** https://www.linkedin.com/in/mohammad-mohin
+✉️ **Email:** mohin.u5271@gmail.com
 
-- **$14.9M+** ad spend in the projects shown
-- **$52M+** sales driven in the projects shown
-- **2,000%+** peak Google Ads ROAS, in four accounts
-- **13.1×** highest full-year Google Ads ROAS
-- **18.1×** highest monthly Meta Ads ROAS
-- **1 → 15** Google Ads team built and led
+## Results from real client accounts
+
+A sample of my work, not all of it: more than 45 anonymized client accounts across Google Ads, Google Ad Grants, Meta Ads and SEO. I worked on many of them for two to three years, and the screenshots cover only part of that time. Every number comes from the account dashboards and reports, or is worked out from them.
+
+| Result | Detail |
+|---|---|
+| **$14.9M+** | ad spend in the projects shown |
+| **$52M+** | sales driven in the projects shown |
+| **2,000%+** | peak Google Ads ROAS, in four accounts |
+| **13.1×** | highest full-year Google Ads ROAS |
+| **18.1×** | highest monthly Meta Ads ROAS |
+| **1 → 15** | Google Ads team built and led |
+
+## Featured case studies
+
+- **$35M sales from $12.6M ad spend** — rebuilding a national US furniture account; ROAS improved from 1.3× to 3.0×, campaigns rebuilt from 71 down to 42.
+- **10.7× Google Ads ROAS** — lifting a US fine jewelry store from 6.6× to 10.9× in a year ($62.9K spend → $673K revenue).
+- **18.14× Meta Ads ROAS** — turning $824 in Meta ads into $14.9K in jewelry sales, 11 purchases, January 2026.
+- **$233K organic sales in 90 days** — SEO for a US footwear retailer, 1,540 orders.
+
+## Peak returns
+
+- **41.3×** — US fine jewelry retargeting, December 2025 ($577 spend / $23.8K sales)
+- **27.4×** — US poultry & hatching equipment, Jan 1 – Mar 6, 2026 ($2.19K / $59.8K)
+- **23.0×** — UK home furniture, November 2024 (£304 / £6,988)
+- **20×+** — UK kitchen & restaurant supplier, best day May 19, 2025 (£6.71K / £74K in May)
+- **17.2×** — US supplement brand, Jan – Mar 2026 ($230 / $3.96K)
+- **16.1×** — US fine jewelry Performance Max, November 2025 ($759 / $12.2K)
+
+## How I work — I audit the account before I change it
+
+1. **Is the tracking right?** If conversions are counted wrong, every ROAS decision after that is wrong too.
+2. **Do campaigns compete?** Overlapping campaigns and asset groups split the data and the budget.
+3. **Is the structure too thin?** Too many campaigns means none of them collect enough conversions to learn.
+4. **Where is money wasted?** Long date ranges, not last week, show which spend never earned its place.
+5. **What runs on autopilot?** Auto-applied recommendations and broad settings quietly change the account.
+6. **Who sees the ads?** Location, audience and placement settings decide whose clicks you pay for.
+
+## All case studies in the full portfolio
+
+Full pages with dashboard screenshots: https://mohinsem.github.io
+
+### Google Ads
+- US fine jewelry store — 10.7× ROAS, lifted from 6.6× to 10.9× in a year
+- US poultry & hatching equipment — peak-season ROAS up from 10.6×
+- UK home furniture store — 17.3×, £10 a day into £31.6K in sales
+- German water filter store — 10.2×, nearly doubling ROAS in six months
+- US cabinet & bath hardware — ROAS grown from 1.4× to 7.1× in two years
+- US supplement brand — 5.5×, $191K in the first full year
+- UK paper bag store — +37% ad sales in six months
+- Sportswear brand — +59%, £127K instead of £80K from the same £25.1K spend
+- US vintage prints & maps — $46.5K sales from $11.7K spend in three months
+- UK personalized gift store — ROAS 2.7× to 4.1× in one month on £10 a day
+- Lead generation, workwear, medical and fitness accounts — more sales from less ad spend
+- UK bedding & home textiles — using last season's sales to set this season's budgets
+- Alternative metal ring store — Google Ads from scratch, $2.6K in first weeks
+- Cosmetics e-commerce — restricted products: ad performance and approval
+- National US furniture account — $12.6M spend, $35M sales, ROAS 1.3× → 3.0×
+
+### Meta Ads
+- US jewelry brand — 18.14×, $824 → $14.9K sales
+- High-ticket online store — 7.05× / 8.6× combined Meta return, January 2026
+- Lead generation — about 119 leads a month, 357 leads in three months
+- Cabinet & bath hardware — turning Meta clicks into buyers at nearly twice the rate
+
+### SEO
+- US footwear retailer — $233K organic sales, 1,540 orders in 90 days
+- US lakeside vacation rental — local & travel SEO
+- UK cosmetics store — +28% estimated monthly visits from Google
+- Technical SEO audits — thousands of pages checked, ranking and error findings
+
+## About me
+
+I make ad decisions from account data, not from opinion. I want to know what a campaign cost, what it returned and how that compares with the period before, and I say so when a result is weak as well as when it is strong.
+
+I lead performance marketing at Backspace (since Oct 2026), building and scaling three e-commerce brands for the US market across Google, Meta and TikTok. Before that I headed the Google Ads department at Ecomclips (2022–2026), where I grew the team from 1 to 15, oversaw more than $600K in monthly ad spend by 2026, across 8+ markets, and was named Best Employee of the Year.
+
+**Tools:** Google Ads · Microsoft Ads · Meta Ads · TikTok Ads · Merchant Center · GA4 & GTM · Shopify · SEMrush & Ahrefs
 
 ## Contact
 
 - Email: mohin.u5271@gmail.com
 - LinkedIn: https://www.linkedin.com/in/mohammad-mohin
+- Portfolio: https://mohinsem.github.io

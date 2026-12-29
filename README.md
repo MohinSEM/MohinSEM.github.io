@@ -2,7 +2,7 @@
 
 Live portfolio: **https://mohinsem.github.io**
 
-**Head of Performance Marketing · E-commerce & Lead Generation Growth**
+**Senior Manager, Performance Marketing and Media Buying · E-commerce & Lead Generation Growth**
 
 I build teams and growth systems behind $52M+ in sales — $14.9M+ ad spend managed, a team of 15 built from scratch, and $600K+ monthly budgets across 8+ markets. Research-backed, data-driven decisions, from scratch to scale and optimization in million-dollar ad accounts.
 
@@ -85,7 +85,7 @@ Full pages with dashboard screenshots: https://mohinsem.github.io
 
 ## Leadership and experience
 
-**Oct 2026 – present — Performance marketing lead, Backspace**
+**Oct 2026 – present — Senior Manager, Performance Marketing and Media Buying, Backspace**
 I lead performance marketing, building and scaling three e-commerce brands for the US market across Google, Meta and TikTok.
 
 **2022 – 2026 — Head of Google Ads department, Ecomclips**

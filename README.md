@@ -2,15 +2,17 @@
 
 Live portfolio: **https://mohinsem.github.io**
 
-**Performance Marketing Leader · Google, Microsoft, Meta & TikTok Ads**
+**Head of Performance Marketing · E-commerce & Lead Generation Growth**
 
-I check the tracking, find the waste, then put budget behind what sells.
+I build teams and growth systems behind $52M+ in sales — $14.9M+ ad spend managed, a team of 15 built from scratch, and $600K+ monthly budgets across 8+ markets. Research-backed, data-driven decisions, from scratch to scale and optimization in million-dollar ad accounts.
+
+**Leadership scope:** Team built 1 → 15 · $600K+/month budget · 8+ markets · 45+ client accounts · 3 US e-commerce brands led now at Backspace · Performance analysis and reporting to CMO and HR
 
 🌐 **Full portfolio (all 28 pages):** https://mohinsem.github.io
 💼 **LinkedIn:** https://www.linkedin.com/in/mohammad-mohin
 ✉️ **Email:** mohin.u5271@gmail.com
 
-## Results from real client accounts
+## Scale I have led
 
 A sample of my work, not all of it: more than 45 anonymized client accounts across Google Ads, Google Ad Grants, Meta Ads and SEO. I worked on many of them for two to three years, and the screenshots cover only part of that time. Every number comes from the account dashboards and reports, or is worked out from them.
 
@@ -23,7 +25,7 @@ A sample of my work, not all of it: more than 45 anonymized client accounts acro
 | **18.1×** | highest monthly Meta Ads ROAS |
 | **1 → 15** | Google Ads team built and led |
 
-## Featured case studies
+## Flagship results under my leadership
 
 - **$35M sales from $12.6M ad spend** — rebuilding a national US furniture account; ROAS improved from 1.3× to 3.0×, campaigns rebuilt from 71 down to 42.
 - **10.7× Google Ads ROAS** — lifting a US fine jewelry store from 6.6× to 10.9× in a year ($62.9K spend → $673K revenue).

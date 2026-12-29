@@ -81,6 +81,30 @@ Full pages with dashboard screenshots: https://mohinsem.github.io
 - UK cosmetics store — +28% estimated monthly visits from Google
 - Technical SEO audits — thousands of pages checked, ranking and error findings
 
+## Leadership and experience
+
+**Oct 2026 – present — Performance marketing lead, Backspace**
+I lead performance marketing, building and scaling three e-commerce brands for the US market across Google, Meta and TikTok.
+
+**2022 – 2026 — Head of Google Ads department, Ecomclips**
+- Grew the team from 1 to 15 people.
+- Oversaw more than $600K in monthly ad spend by 2026, across 8+ markets.
+- Named Best Employee of the Year.
+
+### How I built and ran the team
+- **Hiring:** I interviewed candidates and hired the team as the department grew.
+- **Training:** I trained team members to run Google Ads accounts.
+- **Work monitoring:** I monitored the team's work across client accounts.
+- **Client management:** I handled clients directly and took client meetings.
+- **Performance analysis:** I analysed each team member's performance and reported to the CMO and HR.
+
+### Channel skills
+- **Paid media:** Google Search, Shopping, Performance Max and Demand Gen. Meta sales and lead campaigns.
+- **Measurement:** Conversion tracking audits, GA4 and Tag Manager, and checking platform figures against store data.
+- **SEO:** Technical audits, keyword research, on-page work and content plans that support paid campaigns.
+- **Tools:** Google Ads, Microsoft Ads, Meta Ads, TikTok Ads, Merchant Center, GA4, Google Tag Manager, Shopify, SEMrush, Ahrefs.
+- **AI tools:** Claude, Gemini, Grok and Muse AI. I also tested Google's AI Max search ads for a US supplement brand, and paused them when they returned 1.2×.
+
 ## About me
 
 I make research-backed, data-driven decisions — not decisions from opinion. From scratch to scale and optimization, I have hands-on experience managing million-dollar ad accounts: building the structure, testing what works, cutting the waste, and scaling what sells.

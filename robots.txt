@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mohinsem.github.io/sitemap.xml

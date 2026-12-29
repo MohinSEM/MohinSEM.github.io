@@ -83,9 +83,11 @@ Full pages with dashboard screenshots: https://mohinsem.github.io
 
 ## About me
 
-I make ad decisions from account data, not from opinion. I want to know what a campaign cost, what it returned and how that compares with the period before, and I say so when a result is weak as well as when it is strong.
+I make research-backed, data-driven decisions — not decisions from opinion. From scratch to scale and optimization, I have hands-on experience managing million-dollar ad accounts: building the structure, testing what works, cutting the waste, and scaling what sells.
 
-I lead performance marketing at Backspace (since Oct 2026), building and scaling three e-commerce brands for the US market across Google, Meta and TikTok. Before that I headed the Google Ads department at Ecomclips (2022–2026), where I grew the team from 1 to 15, oversaw more than $600K in monthly ad spend by 2026, across 8+ markets, and was named Best Employee of the Year.
+At Backspace, I lead performance marketing for three e-commerce brands selling in the US market across Google, Meta and TikTok Ads. Before that, I headed the Google Ads department at Ecomclips (2022–2026), where I built and led a team from 1 to 15, oversaw more than $600K in monthly ad spend across 8+ markets, and was named Best Employee of the Year.
+
+Across the projects in this portfolio, that work accounts for $14.9M+ in ad spend and $52M+ in sales driven.
 
 **Tools:** Google Ads · Microsoft Ads · Meta Ads · TikTok Ads · Merchant Center · GA4 & GTM · Shopify · SEMrush & Ahrefs
 

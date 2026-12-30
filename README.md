@@ -12,6 +12,21 @@ I build teams and growth systems behind $52M+ in sales — $14.9M+ ad spend mana
 💼 **LinkedIn:** https://www.linkedin.com/in/mohammad-mohin
 ✉️ **Email:** mohin.u5271@gmail.com
 
+## Leadership at a Glance
+
+Performance marketing leader accountable for growth at scale — teams, budgets, and revenue outcomes, not campaigns alone.
+
+- **Mandate:** Senior Manager, Performance Marketing and Media Buying at Backspace, directing growth for three US e-commerce brands across Google, Meta, and TikTok.
+- **Project ownership:** End-to-end ownership of growth projects — from research and strategy to launch, optimisation, scaling, and final result. I take the project, I answer for the outcome.
+- **Organisation built:** Founded and scaled the Google Ads department at Ecomclips from a single seat to a 15-person team — hiring, training, performance standards, and delivery quality under my direction.
+- **Budget authority:** $600K+ in monthly media investment governed across 8+ international markets, allocated on research-backed, data-driven decisions.
+- **Portfolio scope:** 45+ client accounts across e-commerce and lead generation, many retained for two to three years.
+- **Commercial impact:** $14.9M+ in advertising investment directed; $52M+ in revenue generated.
+- **Executive accountability:** Team performance analysed and reported directly to the CMO and HR; client strategy owned at leadership level.
+- **Recognition:** Named Best Employee of the Year.
+
+*From scratch to scale: I build the team, set the strategy, govern the budget — and answer for the result.*
+
 ## Scale I have led
 
 A sample of my work, not all of it: more than 45 anonymized client accounts across Google Ads, Google Ad Grants, Meta Ads and SEO. I worked on many of them for two to three years, and the screenshots cover only part of that time. Every number comes from the account dashboards and reports, or is worked out from them.
